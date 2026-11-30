@@ -48,7 +48,7 @@ Time from start,Number,Name,Principal artist,Genre,Polyphonic (P)/Monophonic (M)
 0:24:50.4,,,,,P,,
 0:25:08,,,,,M,B,
 0:25:32.1,,当你孤单你会想起谁,,Chinese pop,P,A,
-0:25:47.8,,,,,P,,
+0:25:47.8,50,,,,P,,
 0:26:27,,,,Chinese pop,P,,
 0:26:53,,,,,P,,
 0:27:13.3,,Let it go (from Frozen),,,P,A,
@@ -56,7 +56,7 @@ Time from start,Number,Name,Principal artist,Genre,Polyphonic (P)/Monophonic (M)
 0:28:13.0,,,,Chinese pop,P,,
 0:29:18.1,,,,,P,,
 0:29:53,57,L'amour est bleu,,English pop,P,,
- 0:30:32.4,,,,,P,,
+0:30:32.4,,,,,P,,
 0:31:28,,,,,P,,
 0:32:14.3,,,,,P,,
 0:32:44.4,,,,,P,,
@@ -72,7 +72,7 @@ Time from start,Number,Name,Principal artist,Genre,Polyphonic (P)/Monophonic (M)
 0:36:50,,,,English trad.,P,,
 0:37:15,,,,Chinese pop,P,,
 0:37:34.8,,,,,P,,
-0:38:04.9,,It's a small world after all,,English pop,P,,
+0:38:04.9,,It's a small world after all,,English pop,P,,Again!!
 0:38:23.4,,Yankee doodle,,English trad.,P,,
 0:38:42,,,,,P,,
 0:39:10,,十年,陈奕迅,Chinese pop,P,,
@@ -97,7 +97,7 @@ Time from start,Number,Name,Principal artist,Genre,Polyphonic (P)/Monophonic (M)
 0:46:4X,,,,,P,C,
 0:47:04,,,,,P,,
 0:47:23,,,,,P,,
-0:47:50.1,,,,Chinese trad.,P,,
+0:47:50.1,100,,,Chinese trad.,P,,
 0:48:07.3,,,,Chinese trad.,P,,
 0:48:32.5,,,,Chinese pop,P,B,Goes weirdly modal at the end
 0:48:51.5,,,,Chinese pop,P,,
@@ -134,23 +134,73 @@ Time from start,Number,Name,Principal artist,Genre,Polyphonic (P)/Monophonic (M)
 1:02:49.6,,,,,P,,
 
 
-
-1:32:xx,200,White Christmas,Bing Crosby,Christmas,P,B,Too slow!
-
-,213,My Grandfather's clock,,English trad.,,,
-,214,Away in a Manger (Mueller melody),,Christmas,,,
-
-,218,Santa Claus is coming to town,,Christmas,P,A,
-
-,222,Love story,,English pop,,,
-
+1:29:26.8,,Donna donna,,,P,,
+1:29:46,,,,,,,Very short!
+1:27:54,,,,,,,
+1:30:0X,,,,Chinese pop,P,,
+1:30:24.6,,,,,P,,
+1:30:43.9,,,,,,,
+1:30:57.6,,,,,,,
+1:31:23,,,,,,B,Wierdly modal at some point
+1:31:44,,,,,,,
+1:32:08,,,,,,,
+1:32:26,200,White Christmas,Bing Crosby,Christmas,P,B,Too slow!
+1:33:30.5,,,,,,,
+1:34:03.4,,B.I.N.G.O.,,,,,Again!
+1:34:17,,,,,,,
+1:34:47,,,,,,,
+1:35:00.6,,,,,,,
+1:35:27.2,,,,,,,
+1:36:01.8,,Twinkle twinkle (variation),,,,,
+1:36:27.9,,,,,,,
+1:36:46.1,,,,,,,
+1:37:06.5,,,,,,,
+1:37:22.7,,,,,P,B,Too fast
+1:37:46.3,,,,,,,
+1:38:04.8,213,My Grandfather's clock,,English trad.,,,
+1:38:38.9,214,Away in a Manger (Mueller melody),,Christmas,P,,
+1:39:09.4,,,,,,,
+1:39:22.2,,,,Chinese pop,P,,
+1:39:44.9,,,,,,,
+1:40:22.4,218,Santa Claus is coming to town,,Christmas,P,A,
+1:40:35.7,,,,,,,
+1:41:10.7,,,,,,,
+1:41:39.1,,,,,,,
+1:41:56.3,222,Love story,,English pop,,,
+1:42:25,,,,,,,
+1:42:41,,,,,,,
+1:42:58.0,,,,,,,
+1:43:29.4,,Can can,Offenbach,Classical,,,
+1:43:48,,,,,,,
+1:44:07,,,,,,,
+1:44:25.9,,,,,,,
+1:44:48.4,,,,,,,
+1:45:09.1,,,,,,,
+1:45:45,,,,,,,
+1:46:02.6,,,,,,,
+1:46:30,,,,,,,
+1:46:50,,,,,,,
+1:47:09.7,,,,,,,
 1:47:32,,Jolly goatherd (from Sound of music),,,P,,
-1:47:40,,Minuet in G (Anna Magdalena notebook),J.S. Bach,Classical,P,,
-1:48:03,,Old MacDonald had a farm,,English trad.,P,,
+1:47:40,,Minuet in G (Anna Magdalena notebook),J.S. Bach,Classical,P,A,
+1:48:01,,Old MacDonald had a farm,,English trad.,P,,
 1:48:28,240,,,Chinese trad.,M,,All tracks are monophonic from here on
 
-,~248,老鼠愛大米,楊臣剛,Chinese pop,,,
 
+1:48:53.7,,,,,M,,
+1:49:26.3,,,,,M,,
+1:49:40.6,,,,,M,,
+1:49:59.6,,,,,M,,
+1:50:20.0,,,,,M,,
+1:50:46,~248,老鼠愛大米,楊臣剛,Chinese pop,,,
+1:51:06,,,,,,,
+1:52:04,,,,,,,
+1:52:XX,,,,,,,Is there another tune here?
+1:53:03.4,250,,,,,,
+1:53:47.5,,Happy birthday to you,,,,,
+1:54:24,,Twinkle twinkle,,,,,
+1:55:10,,,,,,, 
+1:55:45,,,,,,,
 1:56:23,256,If you're happy and you know it,,English trad.,M,A,
 1:56:45,257,Doe a deer (from Sound of music),,English trad.,M,,
 1:57:11,258,,,,,,
@@ -162,9 +212,18 @@ Time from start,Number,Name,Principal artist,Genre,Polyphonic (P)/Monophonic (M)
 1:58:56,264,Twinkle twinkle little star,,English trad.,M,C,Starts with an inappropriate glissando
 1:59:23,265,,,,,,
 
-,335,朋友,周華健,Chinese pop,M,C,
+,335,朋友,周華健,Chinese pop,  M,C,
+ 
+2:51:25,350,,,,,,
+2:52:44,,,,,,,
+2:53:07,,,Vivaldi,Classical,,,
+2:53:35,,,,Classical,,,
+2:54:36,,,,Classical,,,
+2:55:12,,The swan,Saint-Saen,Classical,,,
+2:55:48,,,,,,,
+2:56:08,,,,,,,
 
-,360,Spring mvmt. I (Four Seasons),Vivaldi,Classical,M,,
+2:57:08,360,Spring mvmt. I (Four Seasons),Vivaldi,Classical,M,,
 
 3:14:26.5,,Joy to the world,,Christmas,M,C,Wrong notes
 3:14:52.0,,The twelve days of Christmas,,Christmas,M,,
